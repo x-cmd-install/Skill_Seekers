@@ -7,7 +7,7 @@ about:
   latestVersion: "v3.11.0"
   latestRelease: "v3.11.0"
   latestPrerelease: ""
-  collectedAt: 2026-12-02T21:22:24Z
+  collectedAt: 2026-12-04T00:56:24Z
 timeline:
   created: 2025-10-17
   lastCommit: 2026-11-27
@@ -15,9 +15,9 @@ timeline:
   lastRelease: 2026-11-27
   lastPrerelease: 
 popularity:
-  star: 15403
+  star: 15408
   watcher: 69
-  fork: 1579
+  fork: 1581
   release: 36
   contributor: 60
   pullRequest: 195
@@ -34,7 +34,7 @@ language:
 totalBytes: 7832404
 recent:
   last30d:
-    since: 2026-11-02
+    since: 2026-11-04
     release: 1
     mergedPR: 10
     openPR: 8
@@ -42,7 +42,7 @@ recent:
     openIssue: 4
     commit: 12
   last60d:
-    since: 2026-10-03
+    since: 2026-10-05
     release: 1
     mergedPR: 15
     openPR: 8
@@ -50,7 +50,7 @@ recent:
     openIssue: 6
     commit: 22
   last90d:
-    since: 2026-09-03
+    since: 2026-09-05
     release: 2
     mergedPR: 23
     openPR: 8
@@ -58,15 +58,15 @@ recent:
     openIssue: 8
     commit: 70
   last180d:
-    since: 2026-06-05
+    since: 2026-06-07
     release: 5
-    mergedPR: 64
+    mergedPR: 58
     openPR: 8
     closedIssue: 11
     openIssue: 9
     commit: 139
   last360d:
-    since: 2025-12-07
+    since: 2025-12-09
     release: 29
     mergedPR: 123
     openPR: 8
@@ -74,7 +74,7 @@ recent:
     openIssue: 18
     commit: 683
   last720d:
-    since: 2024-12-12
+    since: 2024-12-14
     release: 36
     mergedPR: 141
     openPR: 8
@@ -90,7 +90,7 @@ total:
   commit: 937
 ---
 path: /home/runner/.x-repo/github.com/yusufkaraaslan/Skill_Seekers
-collectedAt: 2026-12-02T21:22:28Z
+collectedAt: 2026-12-04T00:56:28Z
 loc:
   Html:
     code: 245973
