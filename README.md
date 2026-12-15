@@ -14,14 +14,14 @@ x install Skill_Seekers
 
 ## Code insight
 
-Total: **444,796** lines of code across **2706** files in the top 5 languages.
+Total: **447,146** lines of code across **2719** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Html | 245,973 | 87,429 | 493,417 | 1995 |
-| Python | 157,594 | 11,363 | 31,404 | 523 |
-| Tsx | 11,346 | 259 | 909 | 74 |
-| Json | 8,642 | 0 | 32 | 26 |
+| Html | 245,974 | 87,429 | 493,417 | 1995 |
+| Python | 159,840 | 11,361 | 31,633 | 535 |
+| Tsx | 11,171 | 170 | 887 | 75 |
+| Json | 8,653 | 0 | 32 | 26 |
 | Yaml | 8,563 | 75 | 1,023 | 88 |
 
 ## Source
@@ -33,26 +33,26 @@ Total: **444,796** lines of code across **2706** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v3.11.0` (2026-11-27)
-- **Last commit**: 2026-12-07
+- **Last commit**: 2026-12-15
 
 ## Popularity
 
-- **Stars**: 15,506 · **Forks**: 1,604 · **Open issues**: 277 · **Contributors**: 60
+- **Stars**: 15,508 · **Forks**: 1,604 · **Open issues**: 277 · **Contributors**: 61
 
 ## Totals (cumulative)
 
-- **Releases**: 36 · **Merged PRs**: 145 · **Open PRs**: 14 · **Closed issues**: 224 · **Open issues**: 53 · **Commits**: 945
+- **Releases**: 36 · **Merged PRs**: 151 · **Open PRs**: 14 · **Closed issues**: 224 · **Open issues**: 53 · **Commits**: 979
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-14 | 1 | 6 | 14 | 2 | 5 | 7 |
-| last60d | 2026-10-15 | 1 | 17 | 14 | 4 | 7 | 21 |
-| 90d | 2026-09-15 | 2 | 24 | 14 | 4 | 7 | 31 |
-| last180d | 2026-06-17 | 4 | 59 | 14 | 9 | 10 | 137 |
-| 360d | 2025-12-19 | 29 | 125 | 14 | 89 | 19 | 663 |
-| last720d | 2024-12-24 | 36 | 145 | 14 | 224 | 53 | 945 |
+| 30d | 2026-11-15 | 1 | 12 | 14 | 2 | 5 | 27 |
+| last60d | 2026-10-16 | 1 | 23 | 14 | 4 | 7 | 41 |
+| 90d | 2026-09-16 | 2 | 28 | 14 | 4 | 7 | 51 |
+| last180d | 2026-06-18 | 4 | 65 | 14 | 9 | 10 | 157 |
+| 360d | 2025-12-20 | 29 | 131 | 14 | 89 | 19 | 683 |
+| last720d | 2024-12-25 | 36 | 151 | 14 | 224 | 53 | 979 |
 
 ## Improve this data
 
@@ -63,4 +63,4 @@ Install metadata for Skill_Seekers lives in the [x-cmd/install](https://github.c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261214.yml` · 2026-12-14T13:51:50Z._
+_Snapshot: `data/card/261215.yml` · 2026-12-15T19:25:00Z._
