@@ -37,22 +37,22 @@ Total: **449,188** lines of code across **2729** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 15,590 · **Forks**: 1,633 · **Open issues**: 279 · **Contributors**: 71
+- **Stars**: 15,590 · **Forks**: 1,635 · **Open issues**: 280 · **Contributors**: 71
 
 ## Totals (cumulative)
 
-- **Releases**: 36 · **Merged PRs**: 168 · **Open PRs**: 22 · **Closed issues**: 228 · **Open issues**: 51 · **Commits**: 1037
+- **Releases**: 36 · **Merged PRs**: 168 · **Open PRs**: 24 · **Closed issues**: 228 · **Open issues**: 52 · **Commits**: 1037
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-02 | 0 | 19 | 22 | 3 | 3 | 46 |
-| last60d | 2026-11-02 | 1 | 37 | 22 | 6 | 5 | 70 |
-| 90d | 2026-10-03 | 1 | 42 | 22 | 8 | 5 | 80 |
-| last180d | 2026-07-05 | 4 | 76 | 22 | 13 | 8 | 188 |
-| 360d | 2026-01-06 | 25 | 137 | 22 | 76 | 16 | 644 |
-| last720d | 2025-01-11 | 36 | 168 | 22 | 228 | 51 | 1037 |
+| 30d | 2026-12-03 | 0 | 19 | 24 | 3 | 4 | 46 |
+| last60d | 2026-11-03 | 1 | 37 | 24 | 6 | 6 | 70 |
+| 90d | 2026-10-04 | 1 | 42 | 24 | 8 | 6 | 80 |
+| last180d | 2026-07-06 | 4 | 76 | 24 | 13 | 9 | 188 |
+| 360d | 2026-01-07 | 25 | 137 | 24 | 76 | 17 | 644 |
+| last720d | 2025-01-12 | 36 | 168 | 24 | 228 | 52 | 1037 |
 
 ## Improve this data
 
@@ -63,4 +63,4 @@ Install metadata for Skill_Seekers lives in the [x-cmd/install](https://github.c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/270101.yml` · 2027-01-01T06:31:07Z._
+_Snapshot: `data/card/270102.yml` · 2027-01-02T05:54:11Z._
